@@ -165,6 +165,7 @@ export { default as ToolsIcon } from "./components/ToolsIcon";
 export { default as TrashIcon } from "./components/TrashIcon";
 export { default as TruckIcon } from "./components/TruckIcon";
 export { default as UnpublishIcon } from "./components/UnpublishIcon";
+export { default as UnlinkIcon } from "./components/UnlinkIcon";
 export { default as UnstarredIcon } from "./components/UnstarredIcon";
 export { default as UserIcon } from "./components/UserIcon";
 export { default as UserAddIcon } from "./components/UserAddIcon";
