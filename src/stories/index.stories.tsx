@@ -63,8 +63,8 @@ export const Light = () => (
   </>
 );
 
-Light.parameters = {
-  backgrounds: { default: "dark" },
+Light.globals = {
+  backgrounds: { value: "dark" },
 };
 
 export const CollectionExpanded = {
