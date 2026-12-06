@@ -57,6 +57,7 @@ export { default as ExportIcon } from "./components/ExportIcon";
 export { default as EyeIcon } from "./components/EyeIcon";
 export { default as FeedbackIcon } from "./components/FeedbackIcon";
 export { default as FlameIcon } from "./components/FlameIcon";
+export { default as FolderIcon } from "./components/FolderIcon";
 export { default as GlobeIcon } from "./components/GlobeIcon";
 export { default as GoToIcon } from "./components/GoToIcon";
 export { default as GraphIcon } from "./components/GraphIcon";
