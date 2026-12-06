@@ -1,8 +1,4 @@
 export default {
-  "stories": ["../src/**/*.stories.mdx", "../src/**/*.stories.@(js|jsx|ts|tsx)"],
-  addons: ['@storybook/addon-backgrounds'],
-  framework: {
-    name: "@storybook/react-webpack5",
-    options: {}
-  },
+  stories: ["../src/**/*.stories.@(js|jsx|ts|tsx)"],
+  framework: "@storybook/react-vite",
 };
